@@ -1,0 +1,5 @@
+mysql-connector-python
+requests
+beautifulsoup4
+python-dotenv
+google-generativeai    # optional only if you intend to use Gemini

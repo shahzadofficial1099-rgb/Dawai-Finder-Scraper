@@ -1,0 +1,7 @@
+Weekly Cron Job Instructions:
+1. Schedule this task using Windows Task Scheduler or cron.
+2. Command: C:\Users\Administrator\Desktop\dawaifinder_ready\cron\run_update.bat
+3. Ensure Python is in PATH.
+4. For FIRST RUN (to clear old data and build fresh DB):
+   Run: python cron/db_sync.py --init
+5. Subsequent runs will update prices automatically.
